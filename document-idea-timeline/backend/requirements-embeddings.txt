@@ -1,0 +1,3 @@
+# Optional: real sentence embeddings (all-MiniLM-L6-v2, ~90 MB, downloaded on first start).
+# Without this the backend uses a lexical (TF-IDF word + character n-gram) scorer and still runs.
+fastembed>=0.4
