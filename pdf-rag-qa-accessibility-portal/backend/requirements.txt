@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+python-dotenv>=1.0
+pypdf[crypto]>=4.0  # [crypto] pulls in cryptography for encrypted (AES) PDFs
+pdfminer.six>=20240706  # reads the PDF tag tree for the accessibility preview
+langchain-text-splitters>=0.3
+scikit-learn>=1.4
+numpy>=1.26

@@ -1,0 +1,4 @@
+# Optional: only needed if you want to use IBM watsonx.ai like the Coursera lab.
+-r requirements.txt
+langchain-ibm>=0.3
+ibm-watsonx-ai>=1.1
