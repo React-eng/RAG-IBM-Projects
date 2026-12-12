@@ -1,0 +1,23 @@
+# Dependencies and build output (each project reinstalls these with npm install / pip install)
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets: never push API keys
+.env
+.env.*
+!.env.example
+
+# OS / editor clutter
+.DS_Store
+.vscode/
+
+# Course lab code/notes: IBM course material, kept local, not published
+coursera-labs/
+
+# Vite dev-server cache
+.vite/
